@@ -1,0 +1,7 @@
+chroma_db/
+__pycache__/
+.env
+*.xlsx
+rag.ipynb
+run_test.py
+app.py
